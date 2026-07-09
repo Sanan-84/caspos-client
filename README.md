@@ -32,7 +32,8 @@ Since this library is managed as a localized enterprise package, add it to your 
     "require": {
         "webservis/caspos-client": "@dev"
     }
-}```
+}
+```
 
 Then execute the installation command:
 ``` php 
