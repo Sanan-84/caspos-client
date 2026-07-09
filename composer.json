@@ -1,0 +1,23 @@
+{
+    "name": "webpos/caspos-client",
+    "description": "Caspos Mobile API Integration SDK for WebPOS.az",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sənan Məmmədov",
+            "email": "developer@webpos.az"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "WebPOS\\Caspos\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
