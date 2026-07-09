@@ -37,7 +37,8 @@ Since this library is managed as a localized enterprise package, add it to your 
 
 Then execute the installation command:
 ``` php 
-composer update webservis/caspos-client ```
+composer update webservis/caspos-client
+```
 
 ## Quick Start & Usage
 ### 1. Initializing the Client
@@ -49,10 +50,11 @@ $client = new CasposClient(
     username: 'WebPOS_User',
     password: 'secure_integration_password',
     port: 5544 // Default integration port
-);```
+);
+```
 
 ### 2. Processing a Fiscal Receipt (Sale)
-```PHP
+```php
 use WebServis\CasposItem;
 use WebServis\CasposSaleRequest;
 use RuntimeException;
@@ -105,7 +107,8 @@ try {
 } catch (RuntimeException $e) {
     // Fired on network dropouts, API timeouts, or hardware communication errors
     echo "Terminal Connection Error: " . $e->getMessage();
-}```
+}
+```
 ### 3. Shift Management Operations
 ```php 
 // Check if the current work day is active
@@ -120,7 +123,8 @@ if ($status['data']['isShiftOpen'] === false) {
 $client->closeShift(
     cashierName: 'Manager Name', 
     documentUuid: bin2hex(random_bytes(16))
-);```
+);
+```
 
 ## Security & Network Isolation Notice
 The Caspos Mobile API operates entirely over unencrypted cleartext HTTP due to device OS constraints. Because username and password credentials are broadcast across the local network in plaintext:
